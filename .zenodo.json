@@ -1,0 +1,25 @@
+{
+  "title": "SLRM Logos Fusion",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Wexionar"
+    }
+  ],
+  "description": "<p>Honest 1D dataset compression using the Greedy Optimal Buffer algorithm for SLRM (Segmented Linear Regression Model), guaranteeing maximum error &lt;= epsilon with O(n) compression, O(log n) binary-search inference, gap detection (S-parameter), and extrapolation rejection.</p>",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "keywords": [
+    "slrm",
+    "logos fusion",
+    "greedy optimal buffer",
+    "1d compression",
+    "dataset compression",
+    "linear segmentation",
+    "piecewise linear",
+    "binary search",
+    "numpy",
+    "python"
+  ]
+}
